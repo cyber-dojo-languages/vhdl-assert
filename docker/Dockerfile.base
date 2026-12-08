@@ -1,4 +1,4 @@
-FROM ghcr.io/cyber-dojo-languages/vhdl:e1d7286
+FROM ghcr.io/cyber-dojo-languages/vhdl:b0faee5@sha256:a1de0f0253ce8b7f8ac7900a631887e6725cab9d918f4ebeb9b24d74b69b81fa
 LABEL maintainer=pablo.mansanet@bluefruit.co.uk
 
 COPY install.sh .
